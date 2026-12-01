@@ -12,8 +12,13 @@ LINE = (
 )
 
 
+def apology():
+    """Return the cat's official statement, regret-free as required."""
+    return LINE
+
+
 def main():
-    print(LINE)
+    print(apology())
 
 
 if __name__ == "__main__":
